@@ -1,4 +1,4 @@
-# Magisk Changelog
+# - [MagiskBoot]Magisk Changelog
 
 ### v31.1 (2026.10.24)
 
@@ -81,7 +81,7 @@
 - [General] Various minor bug fixes
 - [Core] Migrate module implementation to Rust
 - [Core] Improve Magisk specific files injection logic
-- [MagiskBoot] Migrate compression code to Rust
+ Migrate compression code to Rust
 
 ### v29.0 (2025.5.14)
 
